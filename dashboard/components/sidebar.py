@@ -103,7 +103,7 @@ def _refresh_analytics_callback() -> None:
 def render_top_navbar(selected_page: str) -> None:
     """
     Render the top SaaS pill navigation bar matching the reference UI:
-      Left   -> Brand mark (SupplyRisk.ai)
+      Left   -> Brand mark (SupplyRisk Pro)
       Center -> Pill navigation tabs (active tab uses type='primary' white pill)
       Right  -> Reporting date chip + Refresh CTA button
     """
@@ -111,7 +111,7 @@ def render_top_navbar(selected_page: str) -> None:
 
     with brand_col:
         st.markdown(
-            '<div class="top-brand">SupplyRisk<span>.ai</span></div>',
+            '<div class="top-brand">SupplyRisk<span> Pro</span></div>',
             unsafe_allow_html=True,
         )
 
