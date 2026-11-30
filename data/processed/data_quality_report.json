@@ -1,0 +1,66 @@
+{
+  "datasets": [
+    {
+      "dataset": "suppliers",
+      "original_row_count": 10,
+      "cleaned_row_count": 10,
+      "duplicate_count": 0,
+      "missing_value_count": 0,
+      "invalid_record_count": 0,
+      "unmatched_identifier_count": 0
+    },
+    {
+      "dataset": "purchase_orders",
+      "original_row_count": 120,
+      "cleaned_row_count": 120,
+      "duplicate_count": 0,
+      "missing_value_count": 0,
+      "invalid_record_count": 0,
+      "unmatched_identifier_count": 0
+    },
+    {
+      "dataset": "receipts",
+      "original_row_count": 150,
+      "cleaned_row_count": 138,
+      "duplicate_count": 3,
+      "missing_value_count": 2,
+      "invalid_record_count": 6,
+      "unmatched_identifier_count": 3
+    },
+    {
+      "dataset": "inspections",
+      "original_row_count": 165,
+      "cleaned_row_count": 165,
+      "duplicate_count": 0,
+      "missing_value_count": 0,
+      "invalid_record_count": 0,
+      "unmatched_identifier_count": 0
+    },
+    {
+      "dataset": "inventory",
+      "original_row_count": 20,
+      "cleaned_row_count": 20,
+      "duplicate_count": 0,
+      "missing_value_count": 0,
+      "invalid_record_count": 0,
+      "unmatched_identifier_count": 0
+    },
+    {
+      "dataset": "production_demand",
+      "original_row_count": 20,
+      "cleaned_row_count": 20,
+      "duplicate_count": 0,
+      "missing_value_count": 0,
+      "invalid_record_count": 0,
+      "unmatched_identifier_count": 0
+    }
+  ],
+  "totals": {
+    "original_row_count": 485,
+    "cleaned_row_count": 473,
+    "duplicate_count": 3,
+    "missing_value_count": 2,
+    "invalid_record_count": 6,
+    "unmatched_identifier_count": 3
+  }
+}

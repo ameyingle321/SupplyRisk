@@ -1,0 +1,15 @@
+alert_id,severity,alert_type,entity_type,entity_id,entity_name,date,explanation,calculation_inputs,source_record_ids
+ALT001,Critical,Low Stock,material,MAT003,Aluminum Sheet 3mm,2025-06-30,Stock cover 0.07 days < 3 days threshold,"available_qty=7.0, daily_demand=97.6, stock_cover_days=0.07","PO002,PO031,PO062,PO068,PO071,PO108"
+ALT002,Critical,Low Stock,material,MAT006,Circuit Board v3,2025-06-30,Stock cover 1.03 days < 3 days threshold,"available_qty=55.0, daily_demand=53.2, stock_cover_days=1.03","PO005,PO045,PO048,PO054,PO091"
+ALT003,Critical,Low Stock,material,MAT001,Steel Rod 10mm,2025-06-30,Stock cover 2.0 days < 3 days threshold,"available_qty=40.0, daily_demand=20.0, stock_cover_days=2.0","PO029,PO060,PO064,PO080,PO097,PO111"
+ALT004,Critical,Low Stock,material,MAT002,Copper Wire 2mm,2025-06-30,Stock cover 2.67 days < 3 days threshold,"available_qty=40.0, daily_demand=15.0, stock_cover_days=2.67","PO038,PO043,PO049,PO053,PO078"
+ALT006,Critical,Repeated Delay,supplier,SUP002,Bright Components Co,2025-06-30,Supplier has 3 overdue/incomplete POs as of 2025-06-30,"delayed_po_count=3, threshold=2","PO065,PO071,PO095"
+ALT009,Critical,Repeated Delay,supplier,SUP009,Iron Ridge Industries,2025-06-30,Supplier has 4 overdue/incomplete POs as of 2025-06-30,"delayed_po_count=4, threshold=2","PO019,PO054,PO094,PO103"
+ALT005,Warning,Stock Warning,material,MAT005,Plastic Housing B2,2025-06-30,Stock cover 3.42 days is between 3 and 7 days,"available_qty=188.0, daily_demand=55.0, stock_cover_days=3.42","PO018,PO032,PO040,PO059,PO065,PO118"
+ALT007,Warning,Repeated Delay,supplier,SUP003,Crescent Electronics,2025-06-30,Supplier has 2 overdue/incomplete POs as of 2025-06-30,"delayed_po_count=2, threshold=2","PO076,PO116"
+ALT008,Warning,Repeated Delay,supplier,SUP007,Global Plastics Ltd,2025-06-30,Supplier has 2 overdue/incomplete POs as of 2025-06-30,"delayed_po_count=2, threshold=2","PO078,PO118"
+ALT010,Warning,PO Discrepancy,purchase_order,PO020,PO020 (Global Plastics Ltd),2025-03-16,"Ordered 269.0, received 309.0, over-received 40.0, rejected 49.0","ordered=269.0, received=309.0, rejected=49.0",REC021
+ALT011,Warning,PO Discrepancy,purchase_order,PO069,PO069 (Acme Metals Ltd),2024-12-12,"Ordered 474.0, received 547.0, over-received 73.0, rejected 77.0","ordered=474.0, received=547.0, rejected=77.0",REC080
+ALT012,Warning,PO Discrepancy,purchase_order,PO073,PO073 (Evergreen Supplies),2024-11-19,"Ordered 270.0, received 309.0, over-received 39.0, rejected 7.0","ordered=270.0, received=309.0, rejected=7.0",REC084
+ALT013,Warning,PO Discrepancy,purchase_order,PO077,PO077 (Global Plastics Ltd),2024-02-17,"Ordered 427.0, received 483.0, over-received 56.0, rejected 14.0","ordered=427.0, received=483.0, rejected=14.0",REC087
+ALT014,Warning,PO Discrepancy,purchase_order,PO086,PO086 (Iron Ridge Industries),2024-07-03,"Ordered 412.0, received 473.0, over-received 61.0, rejected 10.0","ordered=412.0, received=473.0, rejected=10.0",REC098

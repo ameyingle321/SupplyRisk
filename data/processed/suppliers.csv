@@ -1,0 +1,11 @@
+supplier_id,supplier_name,location,category,contact_email,supplier_id_raw
+SUP001,Acme Metals Ltd,Mumbai,Metals,contact@acme.com,SUP001
+SUP002,Bright Components Co,Pune,Electronics,contact@bright.com,SUP002
+SUP003,Crescent Electronics,Delhi,Electronics,contact@crescent.com,SUP003
+SUP004,Delta Parts Inc,Chennai,Plastics,contact@delta.com,SUP004
+SUP005,Evergreen Supplies,Bangalore,Chemicals,contact@evergreen.com,SUP005
+SUP006,Falcon Materials Corp,Hyderabad,Raw Materials,contact@falcon.com,SUP006
+SUP007,Global Plastics Ltd,Ahmedabad,Plastics,contact@global.com,SUP007
+SUP008,Horizon Hardware,Kolkata,Hardware,contact@horizon.com,SUP008
+SUP009,Iron Ridge Industries,Jaipur,Metals,contact@iron.com,SUP009
+SUP010,Jade Precision Works,Surat,Precision Parts,contact@jade.com,SUP010

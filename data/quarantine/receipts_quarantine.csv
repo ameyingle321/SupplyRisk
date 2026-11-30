@@ -1,0 +1,13 @@
+receipt_id,po_id,received_qty,receipt_date,quarantine_reason,receipt_id_raw,po_id_raw
+REC001,PO001,62,2024-12-03,Exact duplicate row,,
+REC006,PO005,351,2024-05-24,Exact duplicate row,,
+REC011,PO010,410,2024-11-07,Exact duplicate row,,
+REC9200,PO021,100,,Missing required field: receipt_date,REC9200,PO021
+REC9201,PO021,100,,Missing required field: receipt_date,REC9201,PO021
+REC9300,PO031,50,2025-13-01,Invalid date in receipt_date (expected %Y-%m-%d),REC9300,PO031
+REC9301,PO031,50,2025-13-01,Invalid date in receipt_date (expected %Y-%m-%d),REC9301,PO031
+REC9100,PO011,-1,2025-05-01,Invalid or negative quantity in received_qty,REC9100,PO011
+REC9101,PO011,-1,2025-05-01,Invalid or negative quantity in received_qty,REC9101,PO011
+REC9000,PO9990,84,2025-04-15,Unmatched identifier: po_id not found in purchase_orders.po_id,REC9000,PO9990
+REC9001,PO9991,52,2025-04-15,Unmatched identifier: po_id not found in purchase_orders.po_id,REC9001,PO9991
+REC9002,PO9992,27,2025-04-15,Unmatched identifier: po_id not found in purchase_orders.po_id,REC9002,PO9992

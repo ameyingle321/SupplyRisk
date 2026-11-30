@@ -1,0 +1,7 @@
+dataset,original_row_count,cleaned_row_count,duplicate_count,missing_value_count,invalid_record_count,unmatched_identifier_count
+suppliers,10,10,0,0,0,0
+purchase_orders,120,120,0,0,0,0
+receipts,150,138,3,2,6,3
+inspections,165,165,0,0,0,0
+inventory,20,20,0,0,0,0
+production_demand,20,20,0,0,0,0

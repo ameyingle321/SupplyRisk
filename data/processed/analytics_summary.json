@@ -1,0 +1,32 @@
+{
+  "reporting_date": "2025-06-30",
+  "procurement_totals": {
+    "total_po_count": 120,
+    "completed_po_count": 104,
+    "overdue_po_count": 16,
+    "total_ordered_qty": 32394.0,
+    "total_received_qty": 30167.0,
+    "total_accepted_qty": 28787.0,
+    "total_rejected_qty": 1380.0,
+    "total_pending_qty": 2496.0,
+    "total_over_received_qty": 269.0,
+    "total_po_value": 17447555.87,
+    "po_value_available": true,
+    "po_value_note": "Calculated from 120 of 120 POs with valid unit_cost"
+  },
+  "supplier_risk_counts": {
+    "High Risk": 6,
+    "Medium Risk": 3,
+    "Low Risk": 1
+  },
+  "inventory_risk_counts": {
+    "Healthy": 13,
+    "Critical": 4,
+    "Unavailable": 2,
+    "Warning": 1
+  },
+  "alert_counts_by_severity": {
+    "Warning": 8,
+    "Critical": 6
+  }
+}

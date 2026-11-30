@@ -1,0 +1,11 @@
+supplier_id,supplier_name,po_count,total_ordered_qty,total_received_qty,total_accepted_qty,total_rejected_qty,total_pending_qty,overdue_po_count
+SUP001,Acme Metals Ltd,12,3368.0,3386.0,3253.0,133.0,55.0,1
+SUP002,Bright Components Co,22,6701.0,6132.0,5818.0,314.0,569.0,3
+SUP003,Crescent Electronics,10,2685.0,2370.0,2306.0,64.0,315.0,2
+SUP004,Delta Parts Inc,12,3038.0,3038.0,2756.0,282.0,0.0,0
+SUP005,Evergreen Supplies,10,2701.0,2704.0,2581.0,123.0,36.0,1
+SUP006,Falcon Materials Corp,6,1236.0,1130.0,1082.0,48.0,106.0,1
+SUP007,Global Plastics Ltd,17,4387.0,4008.0,3791.0,217.0,475.0,2
+SUP008,Horizon Hardware,8,1883.0,1833.0,1795.0,38.0,50.0,1
+SUP009,Iron Ridge Industries,17,4533.0,3938.0,3803.0,135.0,656.0,4
+SUP010,Jade Precision Works,6,1862.0,1628.0,1602.0,26.0,234.0,1

@@ -1,0 +1,21 @@
+material_id,material_name,available_qty,daily_demand,stock_cover_days,risk_level,pending_inbound_qty,accepted_inbound_qty,inventory_as_of_date,demand_as_of_date,as_of_date_mismatch,po_ids,risk_reason
+MAT003,Aluminum Sheet 3mm,7.0,97.6,0.07,Critical,103.0,1321.0,2025-06-30,2025-06-30,False,"PO002,PO031,PO062,PO068,PO071,PO108",Stock cover 0.07 days < 3 days threshold
+MAT006,Circuit Board v3,55.0,53.2,1.03,Critical,138.0,1184.0,2025-06-30,2025-06-30,False,"PO005,PO045,PO048,PO054,PO091",Stock cover 1.03 days < 3 days threshold
+MAT001,Steel Rod 10mm,40.0,20.0,2.0,Critical,50.0,1501.0,2025-06-30,2025-06-30,False,"PO029,PO060,PO064,PO080,PO097,PO111",Stock cover 2.0 days < 3 days threshold
+MAT002,Copper Wire 2mm,40.0,15.0,2.67,Critical,508.0,1099.0,2025-06-30,2025-06-30,False,"PO038,PO043,PO049,PO053,PO078",Stock cover 2.67 days < 3 days threshold
+MAT005,Plastic Housing B2,188.0,55.0,3.42,Warning,355.0,1381.0,2025-06-30,2025-06-30,False,"PO018,PO032,PO040,PO059,PO065,PO118",Stock cover 3.42 days is between 3 and 7 days
+MAT008,Hydraulic Hose 8mm,1256.0,0.0,,Unavailable,0.0,1691.0,2025-06-30,2025-06-30,False,"PO001,PO003,PO030,PO044,PO074,PO077,PO096",Daily demand is zero or missing; stock cover cannot be calculated
+MAT015,Polyurethane Foam,1460.0,0.0,,Unavailable,180.0,2304.0,2025-06-30,2025-06-30,False,"PO014,PO036,PO046,PO050,PO070,PO098,PO101,PO102,PO105,PO116",Daily demand is zero or missing; stock cover cannot be calculated
+MAT014,Titanium Plate 5mm,204.0,29.1,7.01,Healthy,171.0,1371.0,2025-06-30,2025-06-30,False,"PO004,PO041,PO042,PO057,PO076,PO104,PO110",Stock cover 7.01 days >= 7 days threshold
+MAT017,Brass Fitting 1/2in,693.0,79.9,8.67,Healthy,0.0,1161.0,2025-06-30,2025-06-30,False,"PO023,PO026,PO027,PO039,PO089,PO106",Stock cover 8.67 days >= 7 days threshold
+MAT020,Zinc Die Cast Housing,584.0,64.7,9.03,Healthy,286.0,851.0,2025-06-30,2025-06-30,False,"PO007,PO013,PO022,PO055,PO075,PO103",Stock cover 9.03 days >= 7 days threshold
+MAT011,LED Strip 5V,495.0,49.7,9.96,Healthy,234.0,2817.0,2025-06-30,2025-06-30,False,"PO006,PO015,PO016,PO017,PO069,PO082,PO084,PO088,PO093,PO115,PO119",Stock cover 9.96 days >= 7 days threshold
+MAT013,Carbon Brush Set,1080.0,98.2,11.0,Healthy,0.0,333.0,2025-06-30,2025-06-30,False,PO035,Stock cover 11.0 days >= 7 days threshold
+MAT012,Silicone Seal Ring,797.0,65.4,12.19,Healthy,0.0,2149.0,2025-06-30,2025-06-30,False,"PO009,PO012,PO020,PO073,PO079,PO087,PO112",Stock cover 12.19 days >= 7 days threshold
+MAT019,Magnesium Alloy Rod,1054.0,74.6,14.13,Healthy,0.0,1774.0,2025-06-30,2025-06-30,False,"PO037,PO052,PO056,PO072,PO083,PO117",Stock cover 14.13 days >= 7 days threshold
+MAT007,Bearing Set 6202,1495.0,98.9,15.12,Healthy,0.0,804.0,2025-06-30,2025-06-30,False,"PO058,PO085,PO109",Stock cover 15.12 days >= 7 days threshold
+MAT004,Rubber Gasket Type A,178.0,11.4,15.61,Healthy,0.0,494.0,2025-06-30,2025-06-30,False,"PO008,PO021,PO100",Stock cover 15.61 days >= 7 days threshold
+MAT010,Glass Fiber Panel,696.0,42.1,16.53,Healthy,133.0,1475.0,2025-06-30,2025-06-30,False,"PO010,PO025,PO092,PO095,PO107",Stock cover 16.53 days >= 7 days threshold
+MAT009,Stainless Bolt M8,1378.0,57.6,23.92,Healthy,176.0,1157.0,2025-06-30,2025-06-30,False,"PO011,PO019,PO033,PO066,PO067,PO081,PO120",Stock cover 23.92 days >= 7 days threshold
+MAT018,Nylon Gear 40T,1369.0,37.8,36.22,Healthy,0.0,2828.0,2025-06-30,2025-06-30,False,"PO024,PO028,PO034,PO047,PO061,PO063,PO086,PO090,PO113",Stock cover 36.22 days >= 7 days threshold
+MAT016,Ceramic Filter Disc,923.0,6.5,142.0,Healthy,162.0,1092.0,2025-06-30,2025-06-30,False,"PO051,PO094,PO099,PO114",Stock cover 142.0 days >= 7 days threshold
